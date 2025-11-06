@@ -1,0 +1,82 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fef9f4;
+  color: #3a3a3a;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #d35400; /* burnt orange */
+  color: white;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(211, 84, 0, 0.3);
+}
+
+header h1 {
+  font-weight: 600;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #f39c12; /* bright orange */
+}
+
+.welcome {
+  max-width: 900px;
+  margin: 3rem auto 4rem;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.welcome h2 {
+  font-weight: 600;
+  font-size: 2.25rem;
+  margin-bottom: 0.75rem;
+  color: #d35400;
+}
+
+.welcome p {
+  font-size: 1.125rem;
+  color: #5d5d5d;
+}
+
+.menu {
+  max-width: 900px;
+  margin: 0 auto 5rem;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.menu-item {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(211, 84, 0, 0.15);
+
+  
